@@ -15,9 +15,7 @@ I'm an electronics student focusing on digital electronics, IoT, and PCB design.
 
 ### 📈 GitHub Stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Xenon02&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="Xenon02's GitHub stats" />
-</p>
+![Xenon02's GitHub stats](https://github-readme-stats.vercel.app/api?username=Xenon02&show_icons=true&theme=dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF)
 
 ### 📫 Connect with me
 
