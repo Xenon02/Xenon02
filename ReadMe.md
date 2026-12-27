@@ -1,6 +1,6 @@
 # Jakub Jastrzębski
 
-Electronics engineer and Master's student at Warsaw University of Technology. I mainly program microcontrollers and embedded processors, and I also design PCBs. In 2026 I served as president of ONYKS, the university's microsystems student club.
+Electronics engineer and Master's student at Warsaw University of Technology. I mainly program microcontrollers and embedded processors, and I also design PCBs. I'm the president of ONYKS, the university's microsystems student club.
 
 📍 Warsaw, Poland · [LinkedIn](https://www.linkedin.com/in/jakub-jastrz%C4%99bski-b33ab7457/) · [Email](mailto:xenon0232@gmail.com)
 
